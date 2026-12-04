@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+sentence-transformers
+datasets
+matplotlib
+tqdm
+python-dotenv
+requests
+fastapi
+uvicorn
